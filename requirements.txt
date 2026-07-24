@@ -1,4 +1,2 @@
-torch>=2.0.0
-torchaudio>=2.0.0
-openai-whisper>=20231117
-yt-dlp>=2024.0.0
+faster-whisper>=1.0.0
+yt-dlp

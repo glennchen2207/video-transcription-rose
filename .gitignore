@@ -1,0 +1,24 @@
+# API Keys — 絕不要提交到 repo
+.env
+*.key
+*api_key*
+
+# 暫存檔案
+/tmp/
+*.tmp
+*.temp
+__pycache__/
+*.pyc
+
+# 影片/音訊檔案（下載的暫存）
+*.mp4
+*.mp3
+*.wav
+*.webm
+*.m4a
+*.ogg
+*.flac
+
+# 系統檔案
+.DS_Store
+Thumbs.db
